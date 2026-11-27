@@ -1,0 +1,182 @@
+# NVIDIA（NVDA）AI 供應鏈政策風險與觀察時間軸
+
+**更新日期**：2026-11-27
+
+> 整合 2026-11-27 的四段研究：NVDA 各區營收、民主黨晶片禁令、東南亞 AI 需求、德州資料中心暫停令，加上當週券商報告與富邦投信黃昭棠的看法。
+> 標示原則：**【事實】**＝有來源；**【推論】**＝自行判斷或自算，沒有官方數字。
+
+---
+
+## 一句話結論
+
+三項政策利空（中國歸零、東南亞查轉運、德州暫停新資料中心）**對 2027 年營收影響有限**，因為中國早已排除在財測外，美國客戶佔營收 62–78%。**真正的風險在 2028 年**：資料中心上線時程延後，加上 AI 資本支出能見度下降。台股方面，**跟資料中心上線時程連動的族群（電力、散熱、機櫃）會比 GPU 和伺服器組裝更早反映**。
+
+---
+
+## 1. NVDA 各區營收
+
+⚠️ **統計口徑改變【事實】**：從 FY26 Q3 起，NVDA 依「直接客戶總部所在地」分區（舊制依帳單地址），所以新加坡不再單獨列出。「台灣」主要是鴻海、廣達、緯創這類組裝廠；NVDA 估計 FY26 台灣資料中心營收有 76% 的終端客戶在美國和歐洲。
+
+### 年度（十億美元）
+
+| 年度 | 總營收 | 美國 | 台灣 | 中國含香港 | 新加坡 | 其他 |
+|---|---|---|---|---|---|---|
+| FY25（2025/1，舊制帳單） | 130.5 | 61.3 | 20.6 | 17.1 | 23.7 | 7.9 |
+| FY26（2026/1，新制總部） | 215.9 | 149.6（69%） | 42.3（20%） | 19.7（9%） | — | 4.3（2%） |
+
+- 第三方以新制重算 FY25：美國多 16.2、中國多 7.9 → 新制下 FY25 的中國佔比約 19%，不是 13%（來源：FourWeekMBA）
+
+### 季度（新制，十億美元）
+
+| 季度 | 總營收 | 美國 | 台灣 | 中國含香港 | 其他 |
+|---|---|---|---|---|---|
+| FY27 Q1（2026/4） | 81.6 | 63.8 | 12.0 | 4.6（5.6%） | 1.3 |
+| FY27 Q2（2026/7） | 96.2 | 60.1 | 27.0 | 7.9（8.2%） | 1.3 |
+| FY27 Q3（2026/10） | 115.8 | 待 10-Q 公布 | | | |
+
+- FY27 Q3（11/17 公布）：營收季增 20%、年增 103%，資料中心 107.6 創新高；H200 出貨中國 2.4，之後**已停止出貨**
+- **FY27 Q4 財測 130 ±3%，完全不含中國資料中心營收**
+
+---
+
+## 2. 利空一：民主黨晶片禁令
+
+### 【事實】
+- 2026/11/3 期中選舉，**民主黨拿下參眾兩院**；第 120 屆國會 **2027/1/3 就職**，Jeffries 預定任議長
+- Jeffries 11/9 表態支持把晶片出口限制寫進國防授權法（NDAA）最終版；國會目標年底前通過
+- 參議院版 NDAA 已納入：
+  - **Chip Security Act**：出口管制晶片必須做位置驗證，防止轉運（眾院外委會 2026/7 以 42-0 通過）
+  - **AI Overwatch Act**：國會可以審查先進晶片出口許可
+  - **MATCH Act**：要求盟友也停止賣半導體設備給中國
+- **SAFE CHIPS Act**（Coons＋Ricketts）：2.5 年內禁止放寬對中國的 AI 晶片管制
+- Warren 主張禁止 Blackwell 賣中國 2 年，並要求保留 NVDA 對中國出口的紀錄
+- 三案合計約 120–129 位共同提案人，跨黨派
+
+### 【推論】受影響地區
+| 地區 | 影響 | 說明 |
+|---|---|---|
+| 🇨🇳 中國 | 直接、但大多已反映 | 資料中心已經停出貨、也不在財測內；剩下遊戲卡和 PC，每季約 2–5（自算） |
+| 🇸🇬🇲🇾🇹🇭 東南亞 | 中等 | 位置驗證會擠掉轉運到中國的灰色需求（詳見第 3 節） |
+| 🇦🇪🇸🇦 中東主權 AI | **最大不確定性** | Overwatch 讓國會可以卡大額授權；營收記在美國和台灣客戶名下，報表看不到 |
+| 🇹🇼🇺🇸 台灣、美國 | 間接 | 營收不會直接減少，但如果中東、東南亞的終端需求被砍，台灣組裝廠訂單會跟著少 |
+
+### 【推論】對總營收的影響
+- 基本情境（中國歸零）：**−2~4%**，Q4 財測已經反映
+- 悲觀情境（再加上中東、東南亞授權延遲）：**−5~10%**
+
+---
+
+## 3. 利空二：東南亞 AI 需求
+
+### 【事實】
+- **美國商務部新規則（11/16 公布、11/19 生效）**：不管在哪個國家，只要資料中心提供給中國、澳門或其他 D:5 國家總部企業的算力超過 1,200 萬 TPP，出貨就要先申請美國許可證，目的是封住中國公司在海外租算力、遠端使用的漏洞
+- **Megaspeed 案**：透過新加坡和馬來西亞子公司 Speedmatrix（機房在柔佛 Sedenak 園區），讓至少 **75 億美元**的 NVDA 晶片流向中國企業（Fortune 11/11）；馬來西亞貿工部表示從未核准
+- 馬來西亞資料中心股 MN Holdings、Critical Holdings 一天跌近 20%
+- 美系業者沒有撤：**Google 11/4 宣布 2027–28 年在馬來西亞投資 150 億美元**；大馬券商 Kenanga 認為管制會改變熱潮的樣貌，不會讓它停下來
+- 美國在東南亞只有 **1 位**出口管制官員（Atlantic Council）
+- ⚠️ 有報導稱 NVDA 已暫停出貨伺服器到馬、星、泰、印尼，但只有單一來源、NVDA 沒有證實
+
+### 【推論】
+- 東南亞需求分兩種：
+  - **A 類**：美系雲端業者和當地業者自用 → 不受影響
+  - **B 類**：機房出租給中國公司用（含轉運）→ 會被砍
+- 規模估算：FY25 新加坡營收 237 億，新制重算後中國多出 79 億 → 約 1/3 跟中國客戶有關 → **B 類每年約 50–100 億美元，佔營收 2–5%**（自算）
+- 執法人力有限，比較可能是 NVDA 自己保守、先暫停出貨；合規成本提高會讓東南亞建置放慢 1–2 季
+
+---
+
+## 4. 利空三：德州暫停新資料中心
+
+### 【事實】
+- 8/3：州長 Abbott 下令電網管理機構 ERCOT 稽核所有排隊接電的資料中心案，新案併網審查暫停
+- 9/21：擴大到州環保局（TCEQ）的環評許可也暫停，稽核預計 **12 月中**完成（Texas Tribune、DLA Piper）
+- 德州是全美成長最快的資料中心市場（MIT Tech Review 11/4）
+- Stargate Abilene 已承諾的 1.2GW 照常進行；600MW 的擴建案 2026/3 已因融資問題取消（跟暫停令無關）
+- ⚠️ **未證實**：11/16 TCEQ 已恢復審查（凍結期間卡住約 474GW 的申請）；民主黨籍州長當選人 Hinojosa 上任後可能再暫停（都只有小媒體報導）
+
+### 【推論】
+- 短期（1–2 季）影響小：已拿到許可的案子照常進行；NVDA 的瓶頸是 CoWoS 和電力，不是土地
+- 中期（2027 下半年–2028）風險：德州新案延後 2–4 季，需求轉到新墨西哥、俄亥俄、威斯康辛、路易斯安那、賓州，但那些州的電網一樣緊 → **整體建置變慢，不是需求消失**
+- NVDA 在出貨時認列營收，資料中心延後上線影響的是**下一批訂單的時間**；估計最多讓 2028 年成長率少個位數百分點
+
+---
+
+## 5. 對照：券商報告與市場觀點（2026-11 下旬）
+
+- **黃昭棠（富邦投信）**：2027 年台股走「麥當勞行情」（M 型），不是 Nike 的勾型反彈。Q1 有約 4–5 兆元股利回流和外資回補，可能偏強；**Q2–Q3 要注意 AI 重複下單和砍單**；不要過度槓桿
+- **券商報告審視（11/26–11/27）**：外資賣超收斂；目標價下修主要是倍數下調，EPS 沒變（評價修正，不是基本面轉差）
+  - 目前首選：台光電 2383（信心高）、日月光投控 3711（中）、廣達 2382（中）
+  - 觀察名單：長榮航太、健策、穎崴、台勝科、國巨、台達電、欣興、奇鋐
+- 國外券商普遍點出「**2028 AI capex 疑慮**」，跟本報告的中期風險一致
+
+---
+
+## 6. 台股影響對照
+
+| 族群 | 影響 | 理由（推論） |
+|---|---|---|
+| 伺服器組裝（鴻海、廣達、緯創、英業達） | 小 | 主要出貨給美系雲端業者；德州廠和東南亞廠是組裝廠，不是資料中心，不在暫停令範圍 |
+| 供應中國租戶機房的二線伺服器廠 | 大 | 東南亞 B 類需求被砍 |
+| 電力、散熱、機櫃（台達電、奇鋐、雙鴻、川湖） | 中，**會比 GPU 早反映** | 跟資料中心上線時程直接連動 |
+| 重電、變壓器（華城、士電） | 可能受惠 | 自建電源、電網補強需求 |
+| CCL、PCB、封測（台光電、日月光） | 小 | 跟 NVDA 出貨量連動，2027 年出貨能見度仍高 |
+
+---
+
+## 7. ⏰ 觀察時間軸
+
+| 時間 | 觀察什麼 | 看到什麼代表利多／利空 |
+|---|---|---|
+| **2026/11 底–12 月初** | NVDA FY27 Q3 10-Q 公布的分區營收 | 台灣、美國佔比持續升高＝需求集中在美系雲端業者（利多）；「其他」或台灣下滑＝東南亞或中東被砍 |
+| **12 月** | NVDA 有沒有正式證實暫停東南亞出貨；美國商務部 11/19 新規則的執行細節 | 有證實＝B 類需求提前歸零；Google、微軟東南亞案照常進行＝A 類需求還在 |
+| **12 月中** | ERCOT 對德州資料中心的稽核結果 | 只提高門檻＝影響小；大量剔除排隊案＝2028 德州上線量下修 |
+| **12 月（年底前）** | NDAA 最終條文有沒有保留 Chip Security、Overwatch、MATCH | 全部保留＝中東授權風險升高；被拿掉＝利空解除一半 |
+| **2027/1/3** | 新國會就職，民主黨的第一波晶片法案 | 有沒有提出比 NDAA 更嚴的中東或盟國管制 |
+| **2027/1 中旬** | 德州州長 Hinojosa 上任後的第一份行政命令 | 有發布新的資料中心暫停令＝德州延後的風險確定 |
+| **2027 Q1** | 股利回流、外資回補（黃昭棠）；Vera Rubin 開始放量；台光電、廣達的催化劑 | 外資連續買超＋Rubin 出貨順利＝Q1 偏強的劇本成立 |
+| **2027/2 下旬** | NVDA FY27 Q4 財報（財測 130）和 FY28 Q1 財測 | 超過 130 且財測持續季增＝三項利空都被吸收 |
+| **2027/3** | NVDA GTC：Rubin、Rubin Ultra 的時程 | 時程延後＝供應鏈拉貨遞延 |
+| **2027/4 下旬、7 月下旬** | 微軟、Google、亞馬遜、Meta 財報的資本支出指引，特別是 2028 年的說法 | 2028 capex 有指引而且成長＝中期風險解除；出現「放緩」或「消化」＝黃昭棠提醒的 Q2–Q3 砍單風險 |
+| **2027 Q2–Q3** | 重複下單、砍單訊號：伺服器廠月營收、CoWoS 產能利用率 | 月營收連續下滑＝M 型的第一個高點出現 |
+| **持續** | 電力和散熱族群的月營收、訂單 | 比 GPU 早反映資料中心延後上線 |
+
+---
+
+## 8. 未能驗證清單
+
+- FY27 Q3 的分區營收還沒公布（等 10-Q）
+- NVDA 暫停東南亞出貨：只有單一來源
+- 德州 11/16 解凍、Hinojosa 再暫停：只有小媒體報導，沒有州政府的原始公告
+- 中東主權 AI 對 NVDA 的營收：公司沒有揭露，影響幅度是推論
+- 東南亞 B 類需求規模、各情境營收影響：都是自算
+
+---
+
+## 參考來源
+
+- [NVIDIA 10-Q（2026/4 季）— SEC](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000052/nvda-20260426.htm)
+- [NVIDIA 10-K FY2026 — SEC](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+- [NVIDIA Q3 FY2027 CFO Commentary — MarketScreener](https://www.marketscreener.com/news/nvidia-third-quarter-2027-cfo-commentary-ce785edcdc81f420)
+- [Nvidia Stops Shipping H200 Chips to China — Memeburn](https://memeburn.com/nvidia-stops-shipping-h200-chips-to-china/)
+- [Nvidia Recount: Singapore Gone — FourWeekMBA](https://fourweekmba.com/ai-nvidia-recount-singapore-gone-us-16-2b-china-7-9b/)
+- [Where Nvidia's $42B of Taiwan Revenue Really Ends Up — FourWeekMBA](https://fourweekmba.com/ai-where-nvidias-42b-of-taiwan-revenue-really-ends-up/)
+- [Calls for Nvidia probes, new chip export limits intensify — Roll Call 11/12](https://rollcall.com/2026/11/12/calls-for-nvidia-probes-new-chip-export-limits-intensify/)
+- [US lawmakers push for tougher China export controls in defense bill — Korea Times 11/11](https://www.koreatimes.co.kr/world/20261111/us-lawmakers-push-for-tougher-china-export-controls-in-defense-bill-amid-nvidia-scrutiny)
+- [Congress Eyes Defense Bill to Curb AI Chip Exports — Winbuzzer 11/27](https://winbuzzer.com/2026/11/27/congress-eyes-defense-bill-to-curb-ai-chip-exports-to-china-xcxwbn/)
+- [Senators unveil bill to prevent easing of curbs — MarketScreener](https://uk.marketscreener.com/news/us-senators-unveil-bill-to-prevent-easing-of-curbs-on-nvidia-chip-sales-to-china-ce7d51dcd98af625)
+- [Democratic Party gains US House majority — Al Jazeera 11/4](https://www.aljazeera.com/news/2026/11/4/democratic-party-gains-us-house-majority-in-2026-midterm-elections)
+- [Megaspeed moved $7.5B of Nvidia chips — Fortune 11/11](https://fortune.com/2026/11/11/megaspeed-nvidia-chips-china-singapore-malaysia/)
+- [US Tightens AI Chip Controls, Southeast Asia Under Pressure — ExpatGo 11/22](https://www.expatgo.com/2026/11/22/the-nvidia-fallout-us-tightens-ai-chip-controls-putting-southeast-asias-data-centre-boom-under-pressure/)
+- [US chip curbs turn Southeast Asia's AI boom into a compliance test — International Finance](https://internationalfinance.com/technology/nvidia-fallout-us-chip-curbs-turn-southeast-asias-ai-boom-into-a-compliance-test/)
+- [Asia's chip smuggling fears — bne IntelliNews](https://www.intellinews.com/asia-s-chip-smuggling-fears-put-malaysia-thailand-and-singapore-in-the-us-firing-line-486548/)
+- [Chip Security Act and trusted trade — Atlantic Council](https://www.atlanticcouncil.org/blogs/geotech-cues/how-the-chip-security-act-could-usher-in-an-era-of-trusted-trade-with-us-partners/)
+- [Texas pauses environmental permit approval for data centers — Texas Tribune 9/21](https://www.texastribune.org/2026/09/21/texas-data-center-moratorium-water-energy/)
+- [New Texas data center projects frozen until state audits them — Texas Tribune 8/3](https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/)
+- [Abbott expands data center permitting pause — DLA Piper](https://www.dlapiper.com/en-us/insights/publications/2026/09/governor-abbott-expands-data-center-permitting-pause)
+- [Texas was the new epicenter of the AI data center buildout — MIT Tech Review 11/4](https://technologyreview.com/2026/11/04/1148043/texas-was-the-new-epicenter-of-the-ai-data-center-buildout-that-might-be-kaput)
+- [Texas Lifts Data Center Freeze（未證實）— TechNewsReel](https://technewsreel.com/semiconductors-and-chips/texas-lifts-data-center-freeze-as-governor-elect-hinojosa-prepares-new-pause)
+- [Oracle and OpenAI scrap 600MW Abilene expansion — Tom's Hardware](https://www.tomshardware.com/tech-industry/oracle-and-openai-scrap-planned-600mw-abilene-expansion)
+
+---
+
+*不構成投資建議。本報告不含個人持股資訊。*

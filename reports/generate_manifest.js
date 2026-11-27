@@ -18,7 +18,10 @@ function extractDate(text) {
 
 function extractCode(filename) {
   const m = filename.match(/(\d{4,6})/);
-  return m ? m[1] : null;
+  if (m) return m[1];
+  // 美股：檔名含大寫代號（例如 NVDA_xxx.md、Lumentum_LITE.md）
+  const t = filename.match(/(?:^|_)([A-Z]{2,5})(?:_|\.md$)/);
+  return t ? t[1] : null;
 }
 
 const reports = [];
