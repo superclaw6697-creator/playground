@@ -1,6 +1,6 @@
 # NVIDIA（NVDA）AI 供應鏈政策風險與觀察時間軸
 
-**更新日期**：2026-12-01
+**更新日期**：2026-12-02
 
 > 整合 2026-11-27 的四段研究：NVDA 各區營收、民主黨晶片禁令、東南亞 AI 需求、德州資料中心暫停令，加上當週券商報告與富邦投信黃昭棠的看法。
 > 標示原則：**【事實】**＝有來源；**【推論】**＝自行判斷或自算，沒有官方數字。
@@ -74,7 +74,7 @@
 - 馬來西亞資料中心股 MN Holdings、Critical Holdings 一天跌近 20%
 - 美系業者沒有撤：**Google 11/4 宣布 2027–28 年在馬來西亞投資 150 億美元**；大馬券商 Kenanga 認為管制會改變熱潮的樣貌，不會讓它停下來
 - 美國在東南亞只有 **1 位**出口管制官員（Atlantic Council）
-- ⚠️ **暫停出貨（12/1 更新，已有第二個來源）**：《第一財經》引述業內人士（鉅亨 12/1 轉載），NVDA 已通知戴爾、超微等夥伴，**暫緩向泰國、馬來西亞、新加坡、印尼運送搭載先進 AI 晶片的伺服器，恢復時間未定**；NVDA 官方仍未證實
+- ⚠️ **暫停出貨（12/1 更新，已有第二個來源）**：《第一財經》引述業內人士（鉅亨 12/1 轉載），NVDA 已通知戴爾、超微等夥伴，**暫緩向泰國、馬來西亞、新加坡、印尼運送搭載先進 AI 晶片的伺服器，恢復時間未定**；NVDA 官方仍未證實。12/2 經濟日報 PMI 報導也直接寫「輝達要求夥伴停止出貨馬泰星印」，但未附來源、無 NVDA 回應（第三篇報導，仍屬未證實）
 - 新規細節（同篇）：出口到印尼、馬來西亞、新加坡、泰國**及巴西**需逐案申請許可；向中企提供超過約 750 顆 H100 等級遠端算力的資料中心要取得許可，**已在提供的業務須在 90 天內補證**，否則斷供
 - 衝擊已到資金端：柔佛一家有中資客戶的資料中心申請擴大貸款，部分貸款方以盡職調查為由延後審批；TikTok 泰國約 1,700 億人民幣的數位基礎建設案、阿里雲、華為雲、騰訊雲的泰國 AI 可用區都直接暴露在風險中
 
@@ -131,6 +131,7 @@
 |---|---|---|
 | **2026/11 底–12 月初** | NVDA FY27 Q3 10-Q 公布的分區營收 | 台灣、美國佔比持續升高＝需求集中在美系雲端業者（利多）；「其他」或台灣下滑＝東南亞或中東被砍 |
 | **12/1、12/3** | 黃仁勳國會作證（經濟日報 11/30、錢線百分百 11/27） | 國會要求加碼管制中東／東南亞＝第 2、3 節利空升高；只聚焦治理問題＝影響有限 |
+| ↳ 12/1 結果 | 眾院閉門聽證近 12 小時；外委會主席 Mast 稱黃仁勳在國安相關問題上「刻意視而不見」、常答「不記得」（聯合報引 WSJ，12/2）。尚無具體法案進度 | 國會態度偏敵意＝第 2 節禁令風險升高；看 12/3 第二場是否出現具體管制要求 |
 | **12/4** | 台積電亞利桑那擴建動土（川普預計出席） | 有沒有宣布新的美國產能或關稅豁免 |
 | **12/10** | FOMC（市場預期升息 1 碼） | 升息＋偏鷹＝高本益比的 AI 股評價承壓 |
 | **12 月** | NVDA 有沒有正式證實暫停東南亞出貨（業內消息已有兩個來源）；美國商務部新規則的執行細節 | 有證實＝B 類需求提前歸零；Google、微軟東南亞案照常進行＝A 類需求還在 |
@@ -175,6 +176,8 @@
 - [US Tightens AI Chip Controls, Southeast Asia Under Pressure — ExpatGo 11/22](https://www.expatgo.com/2026/11/22/the-nvidia-fallout-us-tightens-ai-chip-controls-putting-southeast-asias-data-centre-boom-under-pressure/)
 - [US chip curbs turn Southeast Asia's AI boom into a compliance test — International Finance](https://internationalfinance.com/technology/nvidia-fallout-us-chip-curbs-turn-southeast-asias-ai-boom-into-a-compliance-test/)
 - [輝達暫緩東南亞四國出貨 AI 伺服器（第一財經）— 鉅亨 12/1](https://news.cnyes.com/news/id/6676216)
+- [黃仁勳閉門聽證近 12 小時、Mast 批「刻意視而不見」— 經濟日報 12/2](https://money.udn.com/money/story/5599/9914789)
+- [11 月 PMI 報導（提及輝達停止東南亞出貨）— 經濟日報 12/2](https://money.udn.com/money/story/10869/9914157)
 - [Asia's chip smuggling fears — bne IntelliNews](https://www.intellinews.com/asia-s-chip-smuggling-fears-put-malaysia-thailand-and-singapore-in-the-us-firing-line-486548/)
 - [Chip Security Act and trusted trade — Atlantic Council](https://www.atlanticcouncil.org/blogs/geotech-cues/how-the-chip-security-act-could-usher-in-an-era-of-trusted-trade-with-us-partners/)
 - [Texas pauses environmental permit approval for data centers — Texas Tribune 9/21](https://www.texastribune.org/2026/09/21/texas-data-center-moratorium-water-energy/)
