@@ -1,6 +1,6 @@
 # NVIDIA（NVDA）AI 供應鏈政策風險與觀察時間軸
 
-**更新日期**：2026-12-02
+**更新日期**：2026-12-03
 
 > 整合 2026-11-27 的四段研究：NVDA 各區營收、民主黨晶片禁令、東南亞 AI 需求、德州資料中心暫停令，加上當週券商報告與富邦投信黃昭棠的看法。
 > 標示原則：**【事實】**＝有來源；**【推論】**＝自行判斷或自算，沒有官方數字。
@@ -132,6 +132,8 @@
 | **2026/11 底–12 月初** | NVDA FY27 Q3 10-Q 公布的分區營收 | 台灣、美國佔比持續升高＝需求集中在美系雲端業者（利多）；「其他」或台灣下滑＝東南亞或中東被砍 |
 | **12/1、12/3** | 黃仁勳國會作證（經濟日報 11/30、錢線百分百 11/27） | 國會要求加碼管制中東／東南亞＝第 2、3 節利空升高；只聚焦治理問題＝影響有限 |
 | ↳ 12/1 結果 | 眾院閉門聽證近 12 小時；外委會主席 Mast 稱黃仁勳在國安相關問題上「刻意視而不見」、常答「不記得」（聯合報引 WSJ，12/2）。尚無具體法案進度 | 國會態度偏敵意＝第 2 節禁令風險升高；看 12/3 第二場是否出現具體管制要求 |
+| ↳ 司法面 | DOJ 近 2–3 週對 NVDA 發出傳票，調查晶片走私中國（涉 Megaspeed、Supermicro 出貨流向）；NVDA 定位為「證人」而非調查對象，已表示配合（Reuters／NBC，12/2）。另加州檢察長 11/19 也發傳票（單一來源，待確認） | 若 NVDA 由證人轉為調查對象＝重大利空；配合調查、案件聚焦經銷商＝影響有限，但會強化國會管制東南亞轉運的理由 |
+| **12/3** | 參院公開聽證（直播，第二場） | 看是否提出具體法案：東南亞／中東出口許可、遠端算力管制 |
 | **12/4** | 台積電亞利桑那擴建動土（川普預計出席） | 有沒有宣布新的美國產能或關稅豁免 |
 | **12/10** | FOMC（市場預期升息 1 碼） | 升息＋偏鷹＝高本益比的 AI 股評價承壓 |
 | **12 月** | NVDA 有沒有正式證實暫停東南亞出貨（業內消息已有兩個來源）；美國商務部新規則的執行細節 | 有證實＝B 類需求提前歸零；Google、微軟東南亞案照常進行＝A 類需求還在 |
@@ -176,6 +178,8 @@
 - [US Tightens AI Chip Controls, Southeast Asia Under Pressure — ExpatGo 11/22](https://www.expatgo.com/2026/11/22/the-nvidia-fallout-us-tightens-ai-chip-controls-putting-southeast-asias-data-centre-boom-under-pressure/)
 - [US chip curbs turn Southeast Asia's AI boom into a compliance test — International Finance](https://internationalfinance.com/technology/nvidia-fallout-us-chip-curbs-turn-southeast-asias-ai-boom-into-a-compliance-test/)
 - [輝達暫緩東南亞四國出貨 AI 伺服器（第一財經）— 鉅亨 12/1](https://news.cnyes.com/news/id/6676216)
+- [DOJ 對輝達發出晶片走私調查傳票（NVDA 為證人）— NBC News](https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280)
+- [DOJ sends subpoenas to Nvidia (Reuters via The Standard)](https://www.thestandard.com.hk/world/article/350307/US-DOJ-sends-subpoenas-to-Nvidia-for-help-in-chip-smuggling-probes-source-says)
 - [黃仁勳閉門聽證近 12 小時、Mast 批「刻意視而不見」— 經濟日報 12/2](https://money.udn.com/money/story/5599/9914789)
 - [11 月 PMI 報導（提及輝達停止東南亞出貨）— 經濟日報 12/2](https://money.udn.com/money/story/10869/9914157)
 - [Asia's chip smuggling fears — bne IntelliNews](https://www.intellinews.com/asia-s-chip-smuggling-fears-put-malaysia-thailand-and-singapore-in-the-us-firing-line-486548/)
