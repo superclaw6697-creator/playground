@@ -1,6 +1,6 @@
 # NVIDIA（NVDA）AI 供應鏈政策風險與觀察時間軸
 
-**更新日期**：2026-12-03
+**更新日期**：2026-12-04
 
 > 整合 2026-11-27 的四段研究：NVDA 各區營收、民主黨晶片禁令、東南亞 AI 需求、德州資料中心暫停令，加上當週券商報告與富邦投信黃昭棠的看法。
 > 標示原則：**【事實】**＝有來源；**【推論】**＝自行判斷或自算，沒有官方數字。
@@ -135,6 +135,8 @@
 | ↳ 司法面 | DOJ 近 2–3 週對 NVDA 發出傳票，調查晶片走私中國（涉 Megaspeed、Supermicro 出貨流向）；NVDA 定位為「證人」而非調查對象，已表示配合（Reuters／NBC，12/2）。12/2 司法部長 Blanche 公開表示正調查多起非法晶片銷售，**輝達不是調查對象**、稱其「良好企業公民」（鉅亨 12/3）；同日 NVDA 法務長 Teter 赴眾院閉門簡報出口管制遵循。另加州檢察長 11/19 也發傳票（單一來源，待確認） | 若 NVDA 由證人轉為調查對象＝重大利空；配合調查、案件聚焦經銷商＝影響有限，但會強化國會管制東南亞轉運的理由 |
 | ↳ 12/1 證詞細節 | 民主黨首席議員 Meeks：黃仁勳宣誓下承認「確實有部分晶片被轉運至中國」（未必是 NVDA 晶片），與過去「胡說八道」說法不同；稱從未與 FBI 接觸；承認定期刪簡訊；NVDA 捐款白宮宴會廳時點接近 H200 輸中放行，Meeks 表示將調查。眾院將於數日內公布逐字稿（聯合報 12/3） | 逐字稿若有新事證＝國會立法動能升高；政治獻金議題擴大＝監管風險不只出口管制 |
 | **12/3（台灣 12/3 23:00）** | 參院銀行委員會公開聽證（直播） | 看是否提出具體法案：東南亞／中東出口許可、遠端算力管制 |
+| ↳ 12/3 書面證詞 | 說法比 12/1 退一步：Megaspeed 從「據我所知未轉運」改為晶片「可能遭轉運」、NVDA 配合調查；黃樂洩密從「我不認為曾提供」改為「我從未提供」（聯合報 12/4）。**聽證結果、委員會後續處置尚無報導** | 參院若據此推動東南亞轉運國許可制＝第 3 節風險升高；只停在個人治理問題＝影響有限 |
+| ↳ 職位異動（待確認） | 聯合報 12/4 提及黃仁勳「先歷經短暫卸任又火速復職」，無細節；RealClearPolitics 時間軸寫 11/12 遭董事會撤換、11/23 復職。主流外媒原始報導未查到 | 若屬實＝公司治理風險，需追蹤董事會是否有後續變動 |
 | **12/17** | 商務部長盧特尼克赴參院銀行委員會**閉門**作證（宣誓、製作逐字紀錄），主題為 NVDA 晶片轉運中國（鉅亨 12/3 已證實） | 商務部若宣布加嚴轉運國許可＝第 3 節東南亞需求風險升高 |
 | **12/4** | 台積電亞利桑那擴建動土（川普預計出席） | 有沒有宣布新的美國產能或關稅豁免 |
 | **12/10** | FOMC（市場預期升息 1 碼） | 升息＋偏鷹＝高本益比的 AI 股評價承壓 |
@@ -184,6 +186,9 @@
 - [DOJ 稱輝達非調查對象、盧特尼克 12/17 閉門作證 — 鉅亨 12/3](https://news.cnyes.com/news/id/6678765)
 - [日經：輝達東南亞出貨暫停細節 — 經濟日報 12/3](https://money.udn.com/money/story/5612/9916602)
 - [眾院閉門詢問 12 小時 — 經濟日報 12/3](https://money.udn.com/money/story/5599/9916707)
+- [黃仁勳參院書面證詞改口 — 聯合報 12/4](https://udn.com/news/story/125066/9919154)
+- [提及短暫卸任又復職 — 聯合報 12/4](https://udn.com/news/story/123006/9917006)
+- [RealClearPolitics 參院聽證直播頁（含時間軸）](https://www.realclearpolitics.com/technology/video/watch-live-nvidia-ceo-jensen-huang-testifies-before-senate-banking-committee-on-us-export-controls-2026-12-03)
 - [DOJ 對輝達發出晶片走私調查傳票（NVDA 為證人）— NBC News](https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280)
 - [DOJ sends subpoenas to Nvidia (Reuters via The Standard)](https://www.thestandard.com.hk/world/article/350307/US-DOJ-sends-subpoenas-to-Nvidia-for-help-in-chip-smuggling-probes-source-says)
 - [黃仁勳閉門聽證近 12 小時、Mast 批「刻意視而不見」— 經濟日報 12/2](https://money.udn.com/money/story/5599/9914789)
