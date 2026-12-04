@@ -136,6 +136,7 @@
 | ↳ 12/1 證詞細節 | 民主黨首席議員 Meeks：黃仁勳宣誓下承認「確實有部分晶片被轉運至中國」（未必是 NVDA 晶片），與過去「胡說八道」說法不同；稱從未與 FBI 接觸；承認定期刪簡訊；NVDA 捐款白宮宴會廳時點接近 H200 輸中放行，Meeks 表示將調查。眾院將於數日內公布逐字稿（聯合報 12/3） | 逐字稿若有新事證＝國會立法動能升高；政治獻金議題擴大＝監管風險不只出口管制 |
 | **12/3（台灣 12/3 23:00）** | 參院銀行委員會公開聽證（直播） | 看是否提出具體法案：東南亞／中東出口許可、遠端算力管制 |
 | ↳ 12/3 書面證詞 | 說法比 12/1 退一步：Megaspeed 從「據我所知未轉運」改為晶片「可能遭轉運」、NVDA 配合調查；黃樂洩密從「我不認為曾提供」改為「我從未提供」（聯合報 12/4）。**聽證結果、委員會後續處置尚無報導** | 參院若據此推動東南亞轉運國許可制＝第 3 節風險升高；只停在個人治理問題＝影響有限 |
+| ↳ 12/3 結果 | 聽證約 3 小時。共和黨參議員 Britt 質問為何堅持賣上一代晶片給中國，黃仁勳答：賣舊款可讓中國持續依賴美國技術生態，完全脫鉤等於讓出全球一半市場；華倫多次打斷。川普發長文力挺。NVDA 盤前一度跌逾 4%，盤中收斂大部分跌幅（nana說美股 12/3 影片，單一來源、待新聞確認）。尚未見具體法案或委員會後續處置 | 參院共和黨也質疑對中銷售＝兩黨都對出口立場施壓，第 2 節禁令風險未消；川普力挺＝行政部門短期內不太會加嚴 |
 | ↳ 職位異動（待確認） | 聯合報 12/4 提及黃仁勳「先歷經短暫卸任又火速復職」，無細節；RealClearPolitics 時間軸寫 11/12 遭董事會撤換、11/23 復職。主流外媒原始報導未查到 | 若屬實＝公司治理風險，需追蹤董事會是否有後續變動 |
 | **12/17** | 商務部長盧特尼克赴參院銀行委員會**閉門**作證（宣誓、製作逐字紀錄），主題為 NVDA 晶片轉運中國（鉅亨 12/3 已證實） | 商務部若宣布加嚴轉運國許可＝第 3 節東南亞需求風險升高 |
 | **12/4** | 台積電亞利桑那擴建動土（川普預計出席） | 有沒有宣布新的美國產能或關稅豁免 |
@@ -188,6 +189,7 @@
 - [眾院閉門詢問 12 小時 — 經濟日報 12/3](https://money.udn.com/money/story/5599/9916707)
 - [黃仁勳參院書面證詞改口 — 聯合報 12/4](https://udn.com/news/story/125066/9919154)
 - [提及短暫卸任又復職 — 聯合報 12/4](https://udn.com/news/story/123006/9917006)
+- nana說美股〈肉爛在鍋裡！〉2026.12.03 影片（參院聽證過程）
 - [RealClearPolitics 參院聽證直播頁（含時間軸）](https://www.realclearpolitics.com/technology/video/watch-live-nvidia-ceo-jensen-huang-testifies-before-senate-banking-committee-on-us-export-controls-2026-12-03)
 - [DOJ 對輝達發出晶片走私調查傳票（NVDA 為證人）— NBC News](https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280)
 - [DOJ sends subpoenas to Nvidia (Reuters via The Standard)](https://www.thestandard.com.hk/world/article/350307/US-DOJ-sends-subpoenas-to-Nvidia-for-help-in-chip-smuggling-probes-source-says)
