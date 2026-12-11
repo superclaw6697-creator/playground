@@ -1,14 +1,17 @@
 # NVIDIA（NVDA）AI 供應鏈政策風險與觀察時間軸
 
-**更新日期**：2026-12-09
+**更新日期**：2026-12-11
 
 > 整合 2026-11-27 的四段研究：NVDA 各區營收、民主黨晶片禁令、東南亞 AI 需求、德州資料中心暫停令，加上當週券商報告與富邦投信黃昭棠的看法。
 > 12/09 更新：補 12/06–12/09 新發展（10-Q 寬限期最後一天、台股 12/7 跌 2,077 點、DOJ 起訴 Megaspeed 相關人士、眾院情報委員會 12/10 確認、彭博下修 Neocloud capex、Citi 降目標價、FOMC 與 AVGO 財報同日），新增第 0 節。
+> 12/11 更新：補 12/9–12/11 新發展（10-Q 已於美東 12/9 交件、未重編但內控無效＋台灣單一客戶出貨「罰款合理可能且可能重大」、FY27 Q3 分區營收、FOMC 升息、12/10 美股與 12/11 台股大跌、Nscale 停工、黃仁勳 12/10 眾院情報委員會提出「保留所有權」新模式），新增第 0 節，原 12/09 版第 0 節改為 0-1；並查證一篇 Threads 貼文（作者 openbook_song，12/11）對「NV 出租晶片」的分析。
 > 標示原則：**【事實】**＝有來源；**【推論】**＝自行判斷或自算，沒有官方數字。
 
 ---
 
 ## 一句話結論
+
+**12/11 更新：10-Q 如期交件、營收未重編，「逾期申報」這個最壞情境已排除；但風險沒有消失，而是換成三件事：(1) 10-Q 明載台灣單一客戶出貨的出口管制罰款「合理可能且可能重大」、金額無法估計；(2) 國會（情報委員會）對黃仁勳仍不買單；(3) 升息＋Neocloud 融資壓力（Nscale 停工）讓 AI capex 疑慮從「2028」提前到現在。** 黃仁勳 12/10 提出的「對海外區域型雲端保留系統所有權」模式，短期是合規護城河、有助保住海外需求；但若擴大，NVDA 會從輕資產轉向替 Neocloud 扛資產與信用風險——這正是 Nscale 事件後市場最怕的方向（推論）。台股：AI 組裝短線仍受台灣出貨審查與 Neocloud 融資雙重壓力。
 
 **12/09 更新：結論從「政策利空對 2027 營收影響有限、風險在 2028」改成「短線主風險已從政策面轉成公司治理與申報面」。** 美東 12/9 是 10-Q 寬限期最後一天（截至台灣 12/9 上午 EDGAR 仍未見 10-Q），且傳有董事不願倉促交件；能否如期交件、營收是否重分類，會決定 NVDA 與台灣 AI 組裝股短線是止跌還是再一段跌。中長期判斷不變：三項政策利空對 2027 營收影響有限，**2028 資料中心上線與 AI capex 放緩仍是主要風險**（彭博 12/7 把 Neocloud 2027–30 capex 下修約 41%，強化此判斷）。台股方面，**AI 組裝（尤其 Neocloud 曝險高者）短線受 NVDA 台灣出貨重審直接衝擊**，電力、散熱仍是較早反映上線時程的族群。
 
@@ -16,7 +19,38 @@
 
 ---
 
-## 0. 本週重點更新（12/06–12/09）
+## 0. 最新更新（12/09–12/11）
+
+### 10-Q 與罰款風險
+- 【事實】**NVDA 於美東 12/9 提交 FY27 Q3（截至 10/25）10-Q**，未逾期；CEO、CFO 結論揭露控制**無效**（因財報內控重大缺失），但重大缺失**未造成**過去或本季財報錯誤，沒有重編（SEC 10-Q）
+- 【事實】10-Q 原文：持續審查「**涉及一家客戶的部分台灣管制產品出貨**」是否符合美國出口規定；若違規將自行申報，「潛在罰款與處分**合理可能（reasonably possible）且可能重大**」，因處於早期階段**無法估計損失區間**（SEC 10-Q Note 10）。未點名客戶與產品
+- 【事實】10-Q 揭露股東集體訴訟：指控 2024/12/19–2026/11/12 期間就 Megaspeed 與黃仁勳的關係做出不實或遺漏陳述（SEC 10-Q）；風險因子新增失去黃仁勳擔任 CEO 的風險（Yahoo Finance 12/10）
+- 【推論】「合理可能」在會計上代表未達「很可能（probable）」、所以不必提列；但「可能重大」＋「無法估計」＝未來任何一季都可能突然認列，是懸在頭上的尾端風險
+
+### 司法與國會
+- 【事實】**12/10 眾院情報委員會閉門機密聽證**（黃仁勳 10 天內第三次赴國會，約 2–3 小時）。黃仁勳為與 Megaspeed 前高層黃樂的關係及個人裝置資安疏失致歉，稱「沒有用 NVIDIA 這種公司領導人應有的方式保護裝置」（Thursday Times、Neoteo 引 AP／NPR）
+- 【事實】議員反應負面：主席 Crawford 表示「失望」、民主黨首席 Himes 稱「巨大的反情報失敗」、Crenshaw 稱擔憂未減（Thursday Times 12/11）
+- 【事實】**黃仁勳書面證詞提出「端到端合規商業模式」**：對海外**區域型雲端服務商**提供完整整合系統，NVDA 在**整個使用年限保留所有權**；定期實地查核、用 fleet intelligence 驗證每套系統位置、雲端商須向 NVDA 揭露終端用戶並取得必要的商務部許可；NVDA 與美國政府分享情報。黃稱「雲端商不能轉賣不屬於它的系統」，若早已實施可避免 Megaspeed 問題；**Vera Rubin 對區域型雲端只以此模式供應**（Axios 12/10、Bloomberg 12/10、Neoteo）。**未公布**：租金／付款方式、租期、哪些客戶算「區域型雲端」、首批客戶與時程
+- 【事實】Fleet Intelligence 是 NVDA 既有服務（免費、主機端 agent 回傳 GPU 遙測、Vera Rubin／Blackwell 支援硬體認證）；NVDA 11/30 新聞稿已宣布**對非美國 Neocloud 強制要求使用**、可驗證產品身分與位置（NVIDIA 官方新聞稿 11/30、NVIDIA 開發者部落格）。外界報導其定位精度約同一般網路地理定位（延遲推算），NVDA 稱非後門、無 kill switch（Tom's Hardware、The Register）
+- 【事實】司法部長 Blanche 12/6 上 NBC《Meet the Press》重申 DOJ 目前沒有 NVDA 或黃仁勳犯罪的證據、NVDA 是證人不是調查對象；但屬暫時性判斷，調查仍在進行（Let's Data Science、FourWeekMBA 轉述；原話「not the targets」未找到逐字出處）
+- 【推論】保留所有權模式主要是給國會與商務部看的合規方案，國會 12/10 反應冷淡，代表不足以單獨化解立法風險；它處理的是「未來海外 Neocloud 轉運」，**不處理 10-Q 中已發生的台灣出貨罰款問題**
+
+### 總經與市場
+- 【事實】**FOMC 美東 12/9 升息 1 碼至 4.00–4.25%（12-0）**，點陣圖顯示 2027 年至少再升兩次（Fed 12/9 聲明、Central Banking）；12/10 公布 11 月 CPI 年增 3.7%、核心 2.9%，通膨黏著（Yahoo Finance 12/10）。→ 12/09 版「FOMC 12/9 美東」判斷正確；背景說法「12/10 升息」是台灣時間
+- 【事實】**12/10 美股**：道瓊 −1,586.58 點（−3.13%）收 49,148.59；那斯達克 −3.03%；S&P 500 −2.91%；VIX 升逾 27% 至約 26（FinMind、Yahoo Finance、CEO Economy）
+- 【事實】**NVDA 12/9 +2.28% 收 132.82（交 10-Q 當天反彈）→ 12/10 −5.46% 收 125.57**，跌破 11/20 低點 125.53（FinMind）
+- 【事實】**Nscale 12/10 宣布西維吉尼亞 Monarch 園區「有序降速」，為處理專案融資暫停施工**；該園區原為 Anthropic 服務（約 450 億美元、6 年承諾，產能未如期交付可取消）；CoreWeave、Nebius 同步下跌；Rowan Digital 也暫停一個德州 300MW 案（Yahoo Finance 12/10）
+- 【事實】**台股 12/11 收 36,814.39，跌 2,065.73 點（−5.31%）**，成交約 6,197 億；**外資賣超約 501.9 億**、投信賣超約 97.5 億（FinMind）。⚠️ 外傳「−5.61%」有誤，以 38,880.12 前收計算為 −5.31%
+- 【推論】Nscale 停工是彭博 12/7 下修 Neocloud capex 的第一個實際案例；也讓「NVDA 若替 Neocloud 持有設備＝承擔信用風險」的疑慮變得具體
+
+### 外部評論查證：Threads「NV 如果真的開始出租」（openbook_song，12/11）
+- 貼文的事實部分（第三場聽證、Vera Rubin 起、海外區域型雲端、保留所有權、禁轉售、實地查核、Fleet Intelligence、揭露終端用戶、商務部許可、付款與租期未公布）與 Axios、Bloomberg、NVIDIA 11/30 新聞稿一致
+- 「不包括 CSP、OEM、企業客戶」是作者推論，報導未明列排除對象；「NV 須自己出錢持有」是情境假設，NVDA 未說明出資方式（列入第 8 節）
+- 【推論】貼文的框架（合規護城河 vs. 替客戶扛 capex）合理；補充兩點：①若租期接近整個使用年限，會計上較可能屬**銷售型租賃**，交付時即可認列大部分營收，所以「營收認列變慢」不一定成立，真正的落差在**現金流**；②貼文沒提到 12/10 議員反應冷淡、Nscale 融資停工、10-Q 台灣罰款風險——市場 12/10 用 NVDA −5.46% 回應，代表新模式短期沒被當成利多
+
+---
+
+## 0-1. 前次更新（12/06–12/09）
 
 ### 申報與治理
 - 【事實】截至台灣 12/9 上午（美東 12/8 晚），SEC EDGAR 上 NVDA 最新申報仍是 12/4 的 NT 10-Q，**10-Q 尚未提交**；寬限期到美東 12/9（台灣 12/10 凌晨至上午）（SEC EDGAR submissions；i10x 12/9）
@@ -67,8 +101,9 @@
 |---|---|---|---|---|---|
 | FY27 Q1（2026/4） | 81.6 | 63.8 | 12.0 | 4.6（5.6%） | 1.3 |
 | FY27 Q2（2026/7） | 96.2 | 60.1 | 27.0 | 7.9（8.2%） | 1.3 |
-| FY27 Q3（2026/10） | 115.8 | 待 10-Q 公布 | | | |
+| FY27 Q3（2026/10） | 115.8 | 72.9（63%） | 30.3（26.2%） | 11.1（9.5%） | 1.6 |
 
+- FY27 Q3 分區來自 12/9 10-Q【事實】：台灣前五大直接客戶占台灣營收 91%；美國列含一家「母公司受限制」的非前五大客戶；中國含香港 110.5 億（去年同期 29.7 億），前九月 234.8 億（SEC 10-Q）
 - FY27 Q3（11/17 公布）：營收季增 20%、年增 103%，資料中心 107.6 創新高；H200 出貨中國 2.4，之後**已停止出貨**
 - **FY27 Q4 財測 130 ±3%，完全不含中國資料中心營收**
 
@@ -159,6 +194,7 @@
 | CCL、PCB、封測（台光電、日月光） | 小 | 跟 NVDA 出貨量連動，2027 年出貨能見度仍高 |
 | 台積電（含 ADR） | 短線情緒，基本面小 | 出貨重審影響組裝、不影響晶圓投片（推論）；但為國安基金與外資提款主要標的，12/7 −5.3%、ADR −4.9% |
 | 伺服器高價股（緯穎 6669） | 短線波動最大 | 12/7 −7.1%、12/8 +4.5%；事件落地前高 beta |
+| 直接賣海外 Neocloud 的組裝廠（和碩、緯創、技嘉） | **12/11 新增：中期角色可能改變** | 若 NVDA 對海外區域型雲端改為「自己持有完整系統」，NVDA 變成這段需求的直接買方、ODM 變代工，議價權與客戶關係可能向 NVDA 集中；好處是信用風險從小型 Neocloud 轉到 NVDA（推論，細節未公布） |
 
 ---
 
@@ -181,12 +217,17 @@
 | **12/4** | 台積電亞利桑那擴建動土（川普預計出席） | 有沒有宣布新的美國產能或關稅豁免 |
 | ↳ **12/7 結果（已證實）** | NVDA −5.72% 收 130.87；台股 −2,077 點（−5.07%）收 38,886；費半約 −4%；彭博下修 Neocloud capex 約 41%；Citi 目標價 240→190 | 治理＋申報＋capex 疑慮三重疊加 |
 | ↳ **12/8 結果（已證實）** | DOJ 追加起訴 Megaspeed 相關 3 人（NVDA 非被告）；NVDA −0.77% 收 129.86；台股 +90 點量縮；川普附和 Cruz 挺 NVDA | 跌勢放緩但未止跌，市場等 10-Q |
+| ↳ **12/9 結果（已證實，SEC）** | 10-Q 如期交件；未重編；揭露控制無效；台灣單一客戶出貨罰款「合理可能且可能重大」；NVDA +2.28% | 逾期情境排除；罰款金額成新的不確定性 |
 | **12/9（美東）＝台灣 12/10 凌晨至上午** | **NVDA 10-Q 寬限期最後一天** | 如期交件、總營收不變＝最大不確定性解除，AI 組裝股可望反彈；營收重分類（Megaspeed）＝坐實東南亞轉運；逾期／再延＝Nasdaq 缺失通知、庫藏股受限、再一波賣壓 |
 | **12/9 美東 14:00（台灣 12/10 03:00）** | FOMC 利率決議（CME FedWatch 12/3–12/4：升息 1 碼機率約 93–95%） | 升息＋點陣圖偏鷹＝高本益比 AI 股評價再壓縮；升息但暗示暫停＝利空出盡 |
 | **12/9 美東盤後（台灣 12/10 上午）** | **Broadcom（AVGO）FY26 Q4 財報**（共識營收約 348.6 億美元、EPS 約 3.82） | ASIC／AI 網通指引上修＝AI capex 需求仍在（反駁彭博下修）；指引保守＝2028 capex 放緩疑慮擴大 |
 | **12/10（美東週四，已確認）** | 眾院情報委員會機密聽證（House Intel 官網 12/4 新聞稿確定 12/10，原 12/9 要求已改；不打算解密）。以下為 12/06 版紀錄：12/1 缺席的**眾院情報委員會**約談黃仁勳：鉅亨 12/5 稱主席克勞福德 12/4 宣布黃已同意 **12/10** 出席機密聽證；聯合報 12/5 則稱克勞福德 12/3 致函要求 12/9 出席（日期兩說，以較晚且「已同意」的 12/10 為主；群益晚安 12/4 稱 12/9；與聯合報標題〈黃仁勳國會作證前夕生變！眾議院情報委員會退出〉吻合），錢線百分百稱因涉國安機密改閉門（新聞未見，待確認）；參院共和黨籍主席要求黃仁勳交出相關檔案紀錄，NVDA 被要求 12/10 前確認保存所有文件（錢線百分百、群益晚安）；國會 2027 年前可能約談更多董事 | 看董事會是否被傳喚、CEO 去留 |
+| ↳ **12/10 結果（已證實）** | 黃仁勳情報委員會閉門聽證、致歉；提出海外區域型雲端「保留所有權」模式（Vera Rubin 起）；議員仍不滿意。CPI 年增 3.7%；Nscale 停工；道瓊 −1,586 點、NVDA −5.46% 收 125.57；台股 12/11 −2,066 點、外資賣超約 502 億 | 合規方案未獲國會買單＋升息＋Neocloud 融資壓力三重疊加 |
 | **12/10** | 參院銀行委員會要求 NVDA 確認文件保存期限；美國 CPI | 文件交付不完整＝傳喚全體董事機率升高 |
 | **12/17** | 商務部長盧特尼克赴參院銀行委員會**閉門**作證（宣誓、製作逐字紀錄），主題為 NVDA 晶片轉運中國（鉅亨 12/3 已證實） | 商務部若宣布加嚴轉運國許可＝第 3 節東南亞需求風險升高 |
+| **12/15** | Anthropic 約 3.03 億股（約 21% 流通股）解禁（Yahoo Finance 12/10） | AI 資產賣壓與估值情緒指標 |
+| **12 月–2027 Q1** | 「保留所有權」模式的細節：誰出資（NVDA 自有資產負債表或第三方）、租期、付款方式、最低付款／保證用量、哪些客戶適用、會計處理（銷售型租賃可交付時認列；營業租賃則分年認列） | 第三方出資＋只限少數高風險客戶＝合規利多、財務影響小；NVDA 自己出資且範圍擴大＝資產變重、自由現金流與 ROIC 下滑（利空） |
+| **持續** | 10-Q 台灣出貨案的自行申報與罰款金額 | 金額可估並提列＝不確定性落地；擴大到其他客戶或認定故意＝重大利空 |
 | **12 月** | NVDA 有沒有正式證實暫停東南亞出貨（業內消息已有兩個來源）；美國商務部新規則的執行細節 | 有證實＝B 類需求提前歸零；Google、微軟東南亞案照常進行＝A 類需求還在 |
 | **12 月中** | ERCOT 對德州資料中心的稽核結果 | 只提高門檻＝影響小；大量剔除排隊案＝2028 德州上線量下修 |
 | **12 月（年底前）** | NDAA 最終條文有沒有保留 Chip Security、Overwatch、MATCH | 全部保留＝中東授權風險升高；被拿掉＝利空解除一半 |
@@ -205,7 +246,12 @@
 
 ## 8. 未能驗證清單
 
-- FY27 Q3 的分區營收還沒公布（等 10-Q）；截至 12/9 台灣上午 10-Q 仍未提交
+- 已解決：FY27 Q3 分區營收（10-Q 12/9 已提交，見第 1 節）
+- **台灣出貨案的客戶是誰、罰款金額**：10-Q 未點名、無法估計
+- **「保留所有權」模式細節**：付款方式、租期、出資方、「區域型雲端」的定義與適用客戶都未公布
+- **Threads 貼文（openbook_song，12/11）的說法，未能查證**：①「不包括 CSP、OEM 與企業客戶」——報導只說適用區域型雲端，沒有明確列出排除對象，屬作者推論；②NVDA 須先自行支付系統成本、再分年回收——NVDA 未說明出資方式，屬情境假設；③營收認列變慢、自由現金流落後——取決於合約屬銷售型或營業租賃，目前無資料
+- **黃仁勳基本薪資降至 1 美元**：僅 Thursday Times 單一來源
+- **Blanche 12/6「they're not the targets」原話**：只找到轉述，未找到逐字稿
 - **重大缺失數量**：NT 10-Q 解讀有「兩項」（i10x）與「三項」（filinginsights）兩說
 - **董事想再延、Megaspeed 營收重分類**：僅 Semafor 引述知情人士，NVDA 拒評
 - **Megaspeed 進禁售名單時間**：DOJ／商務部稱 2025/6，NVDA 法務長證詞稱 2025/10
@@ -304,6 +350,23 @@
 - [Broadcom and Adobe Earnings 9 December 2026 — Admiral Markets](https://admiralmarkets.com/analytics/traders-blog/broadcom-adobe-earnings-9-december-2026-ai-test)
 - [A 94.6% hike probability sets the stage for the Fed — CME Group 12/4](https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.html)
 - [Blanche defends Huang security review — magica](https://magica.com/news/blanche-nvidia-huang-security-assessment-trump-return)
+- [NVIDIA 10-Q（FY27 Q3，2026/10/25 季）— SEC 12/9](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [Nvidia (NVDA) Says It Will Control Where Chips Are Used, Keep Ownership — Bloomberg 12/10](https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership)
+- [Nvidia CEO Jensen Huang unveils new chip security measures in Congress — Axios 12/10](https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion)
+- [Jensen Huang unveils sweeping plan to combat Nvidia chip diversion（Axios 轉載）— Yahoo](https://www.yahoo.com/news/politics/articles/jensen-huang-unveils-sweeping-plan-191701014.html)
+- [Nvidia to keep ownership of some AI systems, Huang says — The Thursday Times 12/11](https://thursdaytimes.com/2026/12/11/news/international/nvidia-keep-ownership-ai-systems-huang-house-intelligence-hearing/)
+- [At Nvidia hearing, Huang outlines proposed Vera Rubin ownership plan — Neoteo](https://www.neoteo.com/en/at-nvidia-hearing-huang-outlines-proposed-vera-rubin-ownership-plan)
+- [NVIDIA Announces Expanded National Security and Export Controls Compliance Programs — NVIDIA 11/30](https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs)
+- [Introducing NVIDIA Fleet Intelligence — NVIDIA Developer Blog](https://developer.nvidia.com/blog/introducing-nvidia-fleet-intelligence-for-real-time-gpu-fleet-visibility-and-optimization/)
+- [Nvidia's infrastructure management service isn't for tracking GPUs, but it can — The Register](https://www.theregister.com/2025/12/10/nvidia_chip_tracking/)
+- [FOMC statement December 9, 2026 — Federal Reserve](https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
+- [Fed delivers 25bp hike at final meeting of 2026 — Central Banking](https://www.centralbanking.com/node/7978186)
+- [Stock market today: Dow falls 1,500 points as Fed, AI angst returns — Yahoo Finance 12/10](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html)
+- [S&P 500 sinks 2.91% as Dow slides 3.13% — CEO Economy 12/10](https://ceoeconomy.com/article/nyse-market-close-2026-12-10)
+- [Blanche Says Nvidia Is Not Target of DOJ Chip Probes — Let's Data Science](https://letsdatascience.com/news/blanche-says-nvidia-is-not-target-of-doj-chip-probes-fd864ffd)
+- [Blanche's 'No Evidence' Claims on Nvidia, Checked — FourWeekMBA](https://fourweekmba.com/ai-blanches-no-evidence-claims-on-nvidia-checked-5-lines/)
+- [Threads 貼文：NV 如果真的開始出租（openbook_song，12/11；評論來源，非事實來源）](https://www.threads.com/@openbook_song/post/DgykjS2j1E7)
+- FinMind：TAIEX、NVDA、道瓊收盤與三大法人買賣超（12/7–12/11）
 - 券商報告審視紀錄 2026-12-07、2026-12-08（research/broker_reports/，含 MS Neocloud 曝險、群益營收遞延、台新悲觀情境 35%、SemiAnalysis GW 估計）
 
 ---
